@@ -4,4 +4,4 @@ execute unless score #enabled h.cfg matches 1 run return 0
 execute unless predicate havoc:r54/vanilla_dimension run return 0
 execute on attacker if entity @s[tag=havoc.compat_exempt] run return 0
 execute unless entity @s[gamemode=survival] unless entity @s[gamemode=adventure] run return 0
-execute if predicate havoc:chance/25 run function havoc:combat/swap
+function havoc:combat/swap
