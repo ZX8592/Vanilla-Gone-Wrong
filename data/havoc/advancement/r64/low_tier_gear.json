@@ -1,0 +1,39 @@
+{
+  "criteria": {
+    "wooden": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#havoc:r64/wooden_gear",
+            "components": {
+              "minecraft:max_damage": 59
+            }
+          }
+        ]
+      }
+    },
+    "stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#havoc:r64/stone_gear",
+            "components": {
+              "minecraft:max_damage": 131
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "wooden",
+      "stone"
+    ]
+  ],
+  "rewards": {
+    "function": "havoc:r64/gear/inventory"
+  }
+}

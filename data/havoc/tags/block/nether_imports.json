@@ -112,6 +112,18 @@
     "minecraft:tuff_bricks",
     "minecraft:tuff_slab",
     "minecraft:tuff_stairs",
-    "minecraft:tuff_wall"
+    "minecraft:tuff_wall",
+    "minecraft:polished_calcite",
+    "minecraft:calcite_pillar",
+    "minecraft:calcite_wall",
+    "minecraft:calcite_stairs",
+    "minecraft:polished_calcite_slab",
+    "minecraft:polished_calcite_stairs",
+    "minecraft:polished_calcite_brick_stairs",
+    "minecraft:polished_calcite_brick_wall",
+    "minecraft:calcite_slab",
+    "minecraft:polished_calcite_brick_slab",
+    "minecraft:polished_calcite_bricks",
+    "minecraft:polished_calcite_wall"
   ]
 }

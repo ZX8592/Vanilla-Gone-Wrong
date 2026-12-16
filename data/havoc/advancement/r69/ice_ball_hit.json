@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "minecraft:entity_type": "minecraft:ice_ball"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "havoc:r69/ice/player_hit"
+  }
+}

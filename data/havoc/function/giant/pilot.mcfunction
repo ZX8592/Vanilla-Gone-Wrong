@@ -2,4 +2,4 @@
 function havoc:mob/init/zombie
 data merge entity @s {IsBaby:0b,NoAI:0b}
 function havoc:mob/zombie_weapon
-attribute @s minecraft:follow_range base set 64
+attribute @s minecraft:follow_range base set 56

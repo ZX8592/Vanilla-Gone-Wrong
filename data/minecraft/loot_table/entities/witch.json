@@ -20,8 +20,8 @@
               {
                 "count": {
                   "type": "minecraft:uniform",
-                  "max": 1.0,
-                  "min": 0.0
+                  "max": 1,
+                  "min": 0
                 },
                 "enchantment": "minecraft:looting",
                 "type": "minecraft:enchanted_count_increase"
@@ -46,8 +46,8 @@
               {
                 "count": {
                   "type": "minecraft:uniform",
-                  "max": 1.0,
-                  "min": 0.0
+                  "max": 1,
+                  "min": 0
                 },
                 "enchantment": "minecraft:looting",
                 "type": "minecraft:enchanted_count_increase"
@@ -72,8 +72,8 @@
               {
                 "count": {
                   "type": "minecraft:uniform",
-                  "max": 1.0,
-                  "min": 0.0
+                  "max": 1,
+                  "min": 0
                 },
                 "enchantment": "minecraft:looting",
                 "type": "minecraft:enchanted_count_increase"
@@ -98,8 +98,8 @@
               {
                 "count": {
                   "type": "minecraft:uniform",
-                  "max": 1.0,
-                  "min": 0.0
+                  "max": 1,
+                  "min": 0
                 },
                 "enchantment": "minecraft:looting",
                 "type": "minecraft:enchanted_count_increase"
@@ -124,8 +124,8 @@
               {
                 "count": {
                   "type": "minecraft:uniform",
-                  "max": 1.0,
-                  "min": 0.0
+                  "max": 1,
+                  "min": 0
                 },
                 "enchantment": "minecraft:looting",
                 "type": "minecraft:enchanted_count_increase"
@@ -151,8 +151,8 @@
               {
                 "count": {
                   "type": "minecraft:uniform",
-                  "max": 1.0,
-                  "min": 0.0
+                  "max": 1,
+                  "min": 0
                 },
                 "enchantment": "minecraft:looting",
                 "type": "minecraft:enchanted_count_increase"
@@ -186,8 +186,8 @@
               {
                 "count": {
                   "type": "minecraft:uniform",
-                  "max": 1.0,
-                  "min": 0.0
+                  "max": 1,
+                  "min": 0
                 },
                 "enchantment": "minecraft:looting",
                 "type": "minecraft:enchanted_count_increase"
@@ -197,6 +197,22 @@
         }
       ],
       "rolls": 1
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "havoc:r68/elite"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:nbt": "{Tags:[\"havoc.depth_elite\"]}"
+        }
+      }
     }
   ],
   "random_sequence": "minecraft:entities/witch",

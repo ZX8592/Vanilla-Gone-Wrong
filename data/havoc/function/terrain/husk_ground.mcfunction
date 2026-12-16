@@ -1,0 +1,9 @@
+execute positioned ~-1 ~-0.1 ~-1 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~-1 ~-0.1 ~0 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~-1 ~-0.1 ~1 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~0 ~-0.1 ~-1 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~0 ~-0.1 ~0 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~0 ~-0.1 ~1 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~1 ~-0.1 ~-1 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~1 ~-0.1 ~0 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start
+execute positioned ~1 ~-0.1 ~1 align xyz if block ~ ~ ~ #havoc:dry_soil run function havoc:terrain/dry_start

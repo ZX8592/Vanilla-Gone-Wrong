@@ -7,6 +7,10 @@
     "minecraft:drowned",
     "minecraft:enderman",
     "minecraft:iron_golem",
-    "minecraft:bat"
+    "minecraft:bat",
+    "minecraft:zombified_piglin",
+    "minecraft:guardian",
+    "#havoc:r68/jockey_animals",
+    "minecraft:frostbite"
   ]
 }

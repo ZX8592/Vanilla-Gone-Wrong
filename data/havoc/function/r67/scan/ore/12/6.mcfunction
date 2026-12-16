@@ -1,0 +1,1 @@
+execute positioned ~8.5 ~2 ~-1.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:8,dy:2,dz:-2}

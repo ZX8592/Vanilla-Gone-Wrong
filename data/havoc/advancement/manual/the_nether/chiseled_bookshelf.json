@@ -1,0 +1,36 @@
+{
+  "parent": "havoc:manual/overworld/apple",
+  "display": {
+    "icon": {
+      "id": "minecraft:chiseled_bookshelf"
+    },
+    "title": {
+      "text": "雕纹书架-说明"
+    },
+    "description": {
+      "text": "在附魔台两格内放置雕纹书架，附魔时会先抽其中的书，不足时再消耗普通书架"
+    },
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "visit": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            "havoc:blast_loot_enabled",
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "dimension": "minecraft:the_nether"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

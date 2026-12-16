@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "key": {
     "#": "minecraft:stick",
-    "C": "minecraft:copper_ingot",
+    "C": "minecraft:copper_nugget",
     "X": [
       "minecraft:coal",
       "minecraft:charcoal"
@@ -14,7 +14,7 @@
     "#"
   ],
   "result": {
-    "count": 4,
+    "count": 2,
     "id": "minecraft:copper_torch",
     "components": {
       "minecraft:max_stack_size": 16

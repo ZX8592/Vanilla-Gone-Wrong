@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:rotten_flesh"
+    },
+    "title": {
+      "text": "腐化变质"
+    },
+    "description": {
+      "text": "被亡灵生物近战打伤会使随身携带的一份肉类变成腐肉"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "event": {
+      "trigger": "minecraft:impossible",
+      "conditions": {}
+    }
+  },
+  "parent": "havoc:guide/root"
+}

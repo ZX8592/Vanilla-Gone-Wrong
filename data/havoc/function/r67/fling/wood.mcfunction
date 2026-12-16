@@ -1,0 +1,13 @@
+execute if block ~ ~ ~ #havoc:r67/flung_wood/oak run return run data modify storage havoc:dimension falling set value {id:"minecraft:oak_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/spruce run return run data modify storage havoc:dimension falling set value {id:"minecraft:spruce_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/birch run return run data modify storage havoc:dimension falling set value {id:"minecraft:birch_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/jungle run return run data modify storage havoc:dimension falling set value {id:"minecraft:jungle_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/acacia run return run data modify storage havoc:dimension falling set value {id:"minecraft:acacia_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/dark_oak run return run data modify storage havoc:dimension falling set value {id:"minecraft:dark_oak_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/mangrove run return run data modify storage havoc:dimension falling set value {id:"minecraft:mangrove_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/cherry run return run data modify storage havoc:dimension falling set value {id:"minecraft:cherry_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/pale_oak run return run data modify storage havoc:dimension falling set value {id:"minecraft:pale_oak_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/poplar run return run data modify storage havoc:dimension falling set value {id:"minecraft:poplar_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/crimson run return run data modify storage havoc:dimension falling set value {id:"minecraft:crimson_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/warped run return run data modify storage havoc:dimension falling set value {id:"minecraft:warped_planks"}
+execute if block ~ ~ ~ #havoc:r67/flung_wood/bamboo run return run data modify storage havoc:dimension falling set value {id:"minecraft:bamboo_planks"}

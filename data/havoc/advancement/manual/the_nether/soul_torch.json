@@ -1,0 +1,36 @@
+{
+  "parent": "havoc:manual/the_nether/chiseled_bookshelf",
+  "display": {
+    "icon": {
+      "id": "minecraft:soul_torch"
+    },
+    "title": {
+      "text": "灵魂火把-说明"
+    },
+    "description": {
+      "text": "灵魂火把可保护周围10格内的方块免受怪物足迹转化"
+    },
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "visit": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            "havoc:blast_loot_enabled",
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "dimension": "minecraft:the_nether"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

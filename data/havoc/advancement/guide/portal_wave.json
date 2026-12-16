@@ -8,7 +8,7 @@
       "text": "门庭若市"
     },
     "description": {
-      "text": "在下界传送门旁，迎击一波穿梭而来的入侵者。"
+      "text": "下界传送门会有时涌出怪物"
     },
     "frame": "task",
     "show_toast": true,

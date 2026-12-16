@@ -51,8 +51,19 @@
             "type": "minecraft:sequence",
             "functions": [
               {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:max_damage": 33
+                }
+              },
+              {
                 "type": "minecraft:sequence",
-                "functions": []
+                "functions": [
+                  {
+                    "type": "minecraft:sequence",
+                    "functions": []
+                  }
+                ]
               }
             ]
           }

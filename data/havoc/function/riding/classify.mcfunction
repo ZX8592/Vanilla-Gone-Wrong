@@ -12,4 +12,7 @@ execute if entity @s[type=drowned] run return run function havoc:riding/drowned_
 execute if entity @s[type=#havoc:undead] run return run function havoc:riding/zombie_roll
 execute if entity @s[type=enderman] run return run function havoc:riding/enderman_roll
 execute if entity @s[type=iron_golem] run return run function havoc:riding/golem_roll
+execute if entity @s[type=zombified_piglin] run return run function havoc:r63/riding/piglin_roll
+execute if entity @s[type=guardian] if predicate havoc:chance/15 run return run function havoc:r63/riding/guardian
+execute if entity @s[type=#havoc:r68/jockey_animals] if predicate havoc:night if predicate havoc:chance/6 run return run function havoc:r63/riding/pig
 execute if entity @s[type=bat] run function havoc:riding/bat_cart

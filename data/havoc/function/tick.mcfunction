@@ -6,6 +6,7 @@ execute in minecraft:overworld as @e[type=marker,tag=havoc.death_growth31] at @s
 execute in minecraft:the_nether as @e[type=marker,tag=havoc.death_growth31] at @s run function havoc:r31/death/watch
 execute in minecraft:the_end as @e[type=marker,tag=havoc.death_growth31] at @s run function havoc:r31/death/watch
 scoreboard players add #clock h.time 1
+scoreboard players remove @a[scores={h.swap_cd=1..}] h.swap_cd 1
 scoreboard players operation #minute32 h.time = #clock h.time
 scoreboard players operation #minute32 h.time %= #1200 h.tmp
 scoreboard players operation #second h.time = #clock h.time

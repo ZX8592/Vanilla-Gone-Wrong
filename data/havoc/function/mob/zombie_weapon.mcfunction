@@ -2,6 +2,8 @@ function havoc:r57/equipment/protected {slot:"weapon.mainhand",key:"mainhand"}
 execute if score #gear_protect57 h.tmp matches 1 run return 0
 execute store result score #zombie_weapon h.tmp run random value 1..100
 execute store result score #zombie_y h.tmp run data get entity @s Pos[1]
+# Rolls 95 through 100 are empty hands in all three equipment tables.
+execute if score #zombie_weapon h.tmp matches 95..100 if entity @s[type=!drowned,type=!frostbite,tag=!havoc.ore_zombie19,tag=!havoc.brick_zombie37,tag=!havoc.flower50,tag=!havoc.new_pig_rider63,tag=!havoc.from_zombie] run return run function havoc:r71/hand/choose
 execute store result score #zombie_quality h.tmp run random value 1..100
 data modify storage havoc:r17 zombie.material set value "wooden"
 execute if score #zombie_y h.tmp matches 32.. if score #zombie_quality h.tmp matches 81.. run data modify storage havoc:r17 zombie.material set value "stone"

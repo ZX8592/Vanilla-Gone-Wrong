@@ -8,7 +8,7 @@
       "text": "不问自取"
     },
     "description": {
-      "text": "在村庄开箱，招来铁傀儡的怒火。"
+      "text": "打开天然村庄的箱子会激怒附近的铁傀儡"
     },
     "frame": "task",
     "show_toast": true,

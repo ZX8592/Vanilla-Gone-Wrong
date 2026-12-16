@@ -1,0 +1,36 @@
+{
+  "description": {
+    "text": "失控：首次遇袭"
+  },
+  "supported_items": [
+    "minecraft:firework_rocket",
+    "minecraft:tnt"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:prevent_equipment_drop": {},
+    "minecraft:post_attack": [
+      {
+        "enchanted": "victim",
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "havoc:r71/hand/hit"
+        }
+      }
+    ]
+  }
+}

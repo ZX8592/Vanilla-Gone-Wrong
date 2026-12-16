@@ -1,0 +1,40 @@
+advancement revoke @s only havoc:r64/low_tier_gear
+execute unless score #enabled h.cfg matches 1 run return 0
+execute unless predicate havoc:r54/vanilla_dimension run return 0
+function havoc:r64/gear/slot {slot:"hotbar.0",path:"Inventory[{Slot:0b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.1",path:"Inventory[{Slot:1b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.2",path:"Inventory[{Slot:2b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.3",path:"Inventory[{Slot:3b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.4",path:"Inventory[{Slot:4b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.5",path:"Inventory[{Slot:5b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.6",path:"Inventory[{Slot:6b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.7",path:"Inventory[{Slot:7b}]"}
+function havoc:r64/gear/slot {slot:"hotbar.8",path:"Inventory[{Slot:8b}]"}
+function havoc:r64/gear/slot {slot:"inventory.0",path:"Inventory[{Slot:9b}]"}
+function havoc:r64/gear/slot {slot:"inventory.1",path:"Inventory[{Slot:10b}]"}
+function havoc:r64/gear/slot {slot:"inventory.2",path:"Inventory[{Slot:11b}]"}
+function havoc:r64/gear/slot {slot:"inventory.3",path:"Inventory[{Slot:12b}]"}
+function havoc:r64/gear/slot {slot:"inventory.4",path:"Inventory[{Slot:13b}]"}
+function havoc:r64/gear/slot {slot:"inventory.5",path:"Inventory[{Slot:14b}]"}
+function havoc:r64/gear/slot {slot:"inventory.6",path:"Inventory[{Slot:15b}]"}
+function havoc:r64/gear/slot {slot:"inventory.7",path:"Inventory[{Slot:16b}]"}
+function havoc:r64/gear/slot {slot:"inventory.8",path:"Inventory[{Slot:17b}]"}
+function havoc:r64/gear/slot {slot:"inventory.9",path:"Inventory[{Slot:18b}]"}
+function havoc:r64/gear/slot {slot:"inventory.10",path:"Inventory[{Slot:19b}]"}
+function havoc:r64/gear/slot {slot:"inventory.11",path:"Inventory[{Slot:20b}]"}
+function havoc:r64/gear/slot {slot:"inventory.12",path:"Inventory[{Slot:21b}]"}
+function havoc:r64/gear/slot {slot:"inventory.13",path:"Inventory[{Slot:22b}]"}
+function havoc:r64/gear/slot {slot:"inventory.14",path:"Inventory[{Slot:23b}]"}
+function havoc:r64/gear/slot {slot:"inventory.15",path:"Inventory[{Slot:24b}]"}
+function havoc:r64/gear/slot {slot:"inventory.16",path:"Inventory[{Slot:25b}]"}
+function havoc:r64/gear/slot {slot:"inventory.17",path:"Inventory[{Slot:26b}]"}
+function havoc:r64/gear/slot {slot:"inventory.18",path:"Inventory[{Slot:27b}]"}
+function havoc:r64/gear/slot {slot:"inventory.19",path:"Inventory[{Slot:28b}]"}
+function havoc:r64/gear/slot {slot:"inventory.20",path:"Inventory[{Slot:29b}]"}
+function havoc:r64/gear/slot {slot:"inventory.21",path:"Inventory[{Slot:30b}]"}
+function havoc:r64/gear/slot {slot:"inventory.22",path:"Inventory[{Slot:31b}]"}
+function havoc:r64/gear/slot {slot:"inventory.23",path:"Inventory[{Slot:32b}]"}
+function havoc:r64/gear/slot {slot:"inventory.24",path:"Inventory[{Slot:33b}]"}
+function havoc:r64/gear/slot {slot:"inventory.25",path:"Inventory[{Slot:34b}]"}
+function havoc:r64/gear/slot {slot:"inventory.26",path:"Inventory[{Slot:35b}]"}
+function havoc:r64/gear/slot {slot:"weapon.offhand",path:"equipment.offhand"}

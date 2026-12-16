@@ -1,0 +1,12 @@
+$data modify storage havoc:dimension falling set value {id:"$(block)"}
+$execute if block ~ ~ ~ $(block)[attached=true] run data modify storage havoc:dimension falling.properties.attached set value "true"
+$execute if block ~ ~ ~ $(block)[attached=false] run data modify storage havoc:dimension falling.properties.attached set value "false"
+$execute if block ~ ~ ~ $(block)[thickness=tip_merge] run data modify storage havoc:dimension falling.properties.thickness set value "tip_merge"
+$execute if block ~ ~ ~ $(block)[thickness=tip] run data modify storage havoc:dimension falling.properties.thickness set value "tip"
+$execute if block ~ ~ ~ $(block)[thickness=frustum] run data modify storage havoc:dimension falling.properties.thickness set value "frustum"
+$execute if block ~ ~ ~ $(block)[thickness=middle] run data modify storage havoc:dimension falling.properties.thickness set value "middle"
+$execute if block ~ ~ ~ $(block)[thickness=base] run data modify storage havoc:dimension falling.properties.thickness set value "base"
+$execute if block ~ ~ ~ $(block)[vertical_direction=up] run data modify storage havoc:dimension falling.properties.vertical_direction set value "up"
+$execute if block ~ ~ ~ $(block)[vertical_direction=down] run data modify storage havoc:dimension falling.properties.vertical_direction set value "down"
+$execute if block ~ ~ ~ $(block)[waterlogged=true] run data modify storage havoc:dimension falling.properties.waterlogged set value "true"
+$execute if block ~ ~ ~ $(block)[waterlogged=false] run data modify storage havoc:dimension falling.properties.waterlogged set value "false"

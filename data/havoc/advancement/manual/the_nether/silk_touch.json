@@ -1,5 +1,5 @@
 {
-  "parent": "havoc:manual/the_nether/light_armor",
+  "parent": "havoc:manual/the_end/depth_strider",
   "display": {
     "icon": {
       "id": "minecraft:enchanted_book"
@@ -8,7 +8,7 @@
       "text": "精准采集-说明"
     },
     "description": {
-      "text": "它能让你快速获取方块，但工具需要承受双倍磨损"
+      "text": "它能让你完整采下方块，还能防止挖矿时塌顶"
     },
     "show_toast": false,
     "announce_to_chat": false,
@@ -23,9 +23,14 @@
           "terms": [
             "havoc:blast_loot_enabled",
             {
-              "type": "minecraft:location_check",
+              "type": "minecraft:entity_properties",
+              "entity": "this",
               "predicate": {
-                "dimension": "minecraft:the_nether"
+                "minecraft:type_specific/player": {
+                  "advancements": {
+                    "minecraft:end/kill_dragon": true
+                  }
+                }
               }
             }
           ]

@@ -1,7 +1,7 @@
 execute unless block ~ ~ ~ spawner run return run kill @s
 execute unless data block ~ ~ ~ SpawnData.entity{id:"minecraft:phantom"} run return run kill @s
 execute unless entity @a[distance=..48,gamemode=!spectator] run return 0
-execute unless data block ~ ~ ~ {MinSpawnDelay:500s,MaxSpawnDelay:700s} run data merge block ~ ~ ~ {MinSpawnDelay:500s,MaxSpawnDelay:700s}
+execute unless data block ~ ~ ~ {MinSpawnDelay:600s,MaxSpawnDelay:800s} run data merge block ~ ~ ~ {MinSpawnDelay:600s,MaxSpawnDelay:800s}
 execute store result score #delay23 h.tmp run data get block ~ ~ ~ Delay
 execute unless score #delay23 h.tmp matches 0..1 run return 0
 function havoc:r23/spawner/cap_phantom

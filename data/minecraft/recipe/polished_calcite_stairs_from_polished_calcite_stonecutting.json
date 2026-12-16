@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:polished_calcite",
+  "result": {
+    "id": "minecraft:polished_calcite_stairs",
+    "components": {
+      "minecraft:max_stack_size": 16
+    }
+  }
+}

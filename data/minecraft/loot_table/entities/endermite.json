@@ -31,5 +31,23 @@
         "type": "minecraft:filtered"
       }
     ]
-  }
+  },
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "havoc:r68/elite"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:nbt": "{Tags:[\"havoc.depth_elite\"]}"
+        }
+      }
+    }
+  ]
 }

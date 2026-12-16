@@ -8,7 +8,7 @@
       "text": "身外之物"
     },
     "description": {
-      "text": "凋灵之力让快捷栏和副手中的物品乱了套。"
+      "text": "受到凋零伤害会打乱全部快捷栏与副手，并在脚下长出凋零玫瑰"
     },
     "frame": "task",
     "show_toast": true,

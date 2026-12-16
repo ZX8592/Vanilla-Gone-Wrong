@@ -9,6 +9,10 @@
               {
                 "id": "#havoc:wither_tick",
                 "expected": false
+              },
+              {
+                "id": "#havoc:r58/melee",
+                "expected": false
               }
             ]
           }

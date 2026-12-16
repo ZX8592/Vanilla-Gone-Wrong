@@ -8,15 +8,7 @@
       {
         "effect": {
           "type": "minecraft:set",
-          "value": 0.0
-        }
-      }
-    ],
-    "minecraft:item_damage": [
-      {
-        "effect": {
-          "type": "minecraft:multiply",
-          "factor": 2.0
+          "value": 0
         }
       }
     ]

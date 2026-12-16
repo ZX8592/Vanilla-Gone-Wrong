@@ -7,3 +7,4 @@ function havoc:r13/sleep/wake
 tag @s remove havoc.sleeping
 function havoc:r14/sleep/position with storage havoc:r14 bed
 advancement grant @s only havoc:guide/ambush
+advancement grant @s only havoc:guide/sleep

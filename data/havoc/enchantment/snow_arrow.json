@@ -24,7 +24,7 @@
         "affected": "victim",
         "effect": {
           "type": "minecraft:run_function",
-          "function": "havoc:combat/snow"
+          "function": "havoc:combat/queue_snow"
         },
         "requirements": {
           "entity": "direct_attacker",
@@ -39,7 +39,7 @@
       {
         "effect": {
           "type": "minecraft:run_function",
-          "function": "havoc:combat/snow"
+          "function": "havoc:combat/snow_on_block"
         },
         "requirements": {
           "entity": "this",

@@ -27,7 +27,6 @@ scoreboard players operation #wear_cost56 h.tmp *= #wear_used56 h.tmp
 scoreboard players set #wear_base56 h.tmp 1
 execute if data entity @s SelectedItem.components."minecraft:tool".damage_per_block store result score #wear_base56 h.tmp run data get entity @s SelectedItem.components."minecraft:tool".damage_per_block
 scoreboard players operation #wear_cost56 h.tmp *= #wear_base56 h.tmp
-execute if items entity @s weapon.mainhand *[minecraft:enchantments~[{enchantments:"minecraft:silk_touch",levels:{min:1}}]] run scoreboard players operation #wear_cost56 h.tmp *= #2 h.tmp
 scoreboard players set #wear_div56 h.tmp 0
 execute store result score #wear_div56 h.tmp run data get entity @s SelectedItem.components."minecraft:enchantments"."minecraft:unbreaking"
 scoreboard players add #wear_div56 h.tmp 1

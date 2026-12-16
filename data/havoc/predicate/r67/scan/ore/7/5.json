@@ -1,0 +1,144 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 5,
+      "offsetY": 6,
+      "offsetZ": 2
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 6,
+      "offsetY": -5
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 6,
+      "offsetY": -2,
+      "offsetZ": -1
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 6,
+      "offsetZ": 5
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 6,
+      "offsetY": 1,
+      "offsetZ": -2
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 6,
+      "offsetY": 3,
+      "offsetZ": 4
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 6,
+      "offsetY": 4,
+      "offsetZ": -3
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 7,
+      "offsetY": -5,
+      "offsetZ": 1
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 7,
+      "offsetY": -2
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 7,
+      "offsetY": 1,
+      "offsetZ": -1
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 7,
+      "offsetY": 4,
+      "offsetZ": -2
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 8,
+      "offsetY": -2,
+      "offsetZ": 1
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 8,
+      "offsetY": 1
+    }
+  ]
+}

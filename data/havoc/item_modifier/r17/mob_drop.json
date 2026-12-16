@@ -2,9 +2,17 @@
   "type": "minecraft:sequence",
   "functions": [
     {
-      "type": "minecraft:set_components",
-      "components": {
-        "minecraft:enchantments": {}
+      "type": "minecraft:set_enchantments",
+      "enchantments": {
+        "havoc:axe_break": 0,
+        "havoc:blast_arrow": 0,
+        "havoc:poison_arrow": 0,
+        "havoc:r14/blaze_blast": 0,
+        "havoc:r17/firework_blast": 0,
+        "havoc:snow_arrow": 0,
+        "havoc:sweep": 0,
+        "havoc:weak_arrow": 0,
+        "havoc:wither_arrow": 0
       }
     },
     {

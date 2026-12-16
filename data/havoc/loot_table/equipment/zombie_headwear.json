@@ -63,6 +63,18 @@
         {
           "type": "minecraft:loot_table",
           "value": "havoc:equipment/headwear/shelf_mushroom"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:pumpkin"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carved_pumpkin"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "havoc:equipment/headwear/mob_heads"
         }
       ]
     }

@@ -5,4 +5,4 @@ execute if data entity @s Passengers[0] run return 0
 scoreboard players set #riding h.tmp 0
 execute on vehicle run scoreboard players set #riding h.tmp 1
 execute if score #riding h.tmp matches 1 run return 0
-execute if predicate havoc:chance/15 run function havoc:riding/creeper_on_spider
+function havoc:r63/riding/spider_roll

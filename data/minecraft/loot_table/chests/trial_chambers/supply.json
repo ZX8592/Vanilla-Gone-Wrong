@@ -226,16 +226,27 @@
             "type": "minecraft:sequence",
             "functions": [
               {
-                "count": 1,
-                "type": "minecraft:set_count"
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:max_damage": 33
+                }
               },
               {
-                "damage": {
-                  "type": "minecraft:uniform",
-                  "max": 0.8,
-                  "min": 0.15
-                },
-                "type": "minecraft:set_damage"
+                "type": "minecraft:sequence",
+                "functions": [
+                  {
+                    "count": 1,
+                    "type": "minecraft:set_count"
+                  },
+                  {
+                    "damage": {
+                      "type": "minecraft:uniform",
+                      "max": 0.8,
+                      "min": 0.15
+                    },
+                    "type": "minecraft:set_damage"
+                  }
+                ]
               }
             ]
           }

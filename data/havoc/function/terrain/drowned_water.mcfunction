@@ -1,3 +1,4 @@
+execute if score #soul_torches68 h.tmp matches 1 if function havoc:r68/protection/soul run return 0
 # Generated from the approved checklist; Java 26.3.
 execute unless block ~ ~ ~ #havoc:air run return 0
 scoreboard players set #water_sources h.tmp 0

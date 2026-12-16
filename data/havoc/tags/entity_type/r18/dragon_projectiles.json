@@ -17,6 +17,7 @@
     "minecraft:splash_potion",
     "minecraft:trident",
     "minecraft:wind_charge",
-    "minecraft:wither_skull"
+    "minecraft:wither_skull",
+    "minecraft:ice_ball"
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "items": "#havoc:r63/melee_weapons"
+              }
+            }
+          }
+        },
+        "damage": {
+          "dealt": {
+            "min": 1e-05
+          },
+          "type": {
+            "direct_entity": {
+              "minecraft:entity_type": "minecraft:player"
+            },
+            "tags": [
+              {
+                "id": "#havoc:r56/player_melee",
+                "expected": true
+              }
+            ]
+          },
+          "taken": {
+            "min": 0.01
+          }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "#havoc:r63/squids"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "havoc:r63/squid/ink"
+  }
+}

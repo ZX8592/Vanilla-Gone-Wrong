@@ -23,7 +23,7 @@
                       }
                     },
                     {
-                      "chance": 0.5,
+                      "chance": 0.25,
                       "type": "minecraft:random_chance"
                     }
                   ]
@@ -66,7 +66,7 @@
                       }
                     },
                     {
-                      "chance": 0.5,
+                      "chance": 0.25,
                       "type": "minecraft:random_chance"
                     }
                   ]
@@ -249,6 +249,7 @@
                 "tag": "{havoc_dimension_event:\"overworld_blast\"}",
                 "type": "minecraft:set_custom_data"
               },
+              "havoc:r69/tnt_blast_origin",
               {
                 "components": {
                   "minecraft:max_stack_size": 1,
@@ -624,10 +625,7 @@
                                       "type": "minecraft:inverted",
                                       "term": "minecraft:tool/can_silk_touch"
                                     },
-                                    {
-                                      "type": "minecraft:random_chance",
-                                      "chance": 0.75
-                                    }
+                                    "havoc:r64/discard_scarce_block"
                                   ]
                                 },
                                 {

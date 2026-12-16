@@ -7,7 +7,7 @@
       "text": "床下有人"
     },
     "description": {
-      "text": "驱散床边的黑暗，否则今晚会有恶客造访！"
+      "text": "在光线过暗的床边入睡会惊动附近生成怪物"
     },
     "frame": "task",
     "show_toast": true,

@@ -1,0 +1,645 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -5
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -6
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -4,
+          "offsetZ": 3
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -5,
+          "offsetZ": 3
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -3,
+          "offsetZ": 6
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -4,
+          "offsetZ": 6
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -1,
+          "offsetZ": -8
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -2,
+          "offsetZ": -8
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetZ": -5
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": -1,
+          "offsetZ": -5
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 1,
+          "offsetZ": -2
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetZ": -2
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 2,
+          "offsetZ": 1
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 1,
+          "offsetZ": 1
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 3,
+          "offsetZ": 4
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 2,
+          "offsetZ": 4
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 4,
+          "offsetZ": 7
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 3,
+          "offsetZ": 7
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 6,
+          "offsetZ": -7
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 5,
+          "offsetY": 5,
+          "offsetZ": -7
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -6,
+          "offsetZ": -4
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -7,
+          "offsetZ": -4
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -5,
+          "offsetZ": -1
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -6,
+          "offsetZ": -1
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -4,
+          "offsetZ": 2
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -5,
+          "offsetZ": 2
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -3,
+          "offsetZ": 5
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -4,
+          "offsetZ": 5
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -2,
+          "offsetZ": 8
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -3,
+          "offsetZ": 8
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetZ": -6
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": -1,
+          "offsetZ": -6
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 1,
+          "offsetZ": -3
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetZ": -3
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 2
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 1
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 3,
+          "offsetZ": 3
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 2,
+          "offsetZ": 3
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 4,
+          "offsetZ": 6
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 3,
+          "offsetZ": 6
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 6,
+          "offsetZ": -8
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 6,
+          "offsetY": 5,
+          "offsetZ": -8
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 7,
+          "offsetY": -6,
+          "offsetZ": -5
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 7,
+          "offsetY": -7,
+          "offsetZ": -5
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 7,
+          "offsetY": -5,
+          "offsetZ": -2
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 7,
+          "offsetY": -6,
+          "offsetZ": -2
+        }
+      ]
+    },
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:gravity_dirt"
+            }
+          },
+          "offsetX": 7,
+          "offsetY": -4,
+          "offsetZ": 1
+        },
+        {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": "#havoc:fall_through"
+            }
+          },
+          "offsetX": 7,
+          "offsetY": -5,
+          "offsetZ": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,10 @@
-# Generated from the approved checklist; Java 26.3.
-scoreboard players set #heavy_active h.tmp 0
-execute if predicate havoc:wet if score @s h.armor matches 1.. run scoreboard players set #heavy_active h.tmp 1
-execute if score #heavy_active h.tmp matches 1 unless score @s h.r17_weight = @s h.armor run function havoc:r16/water/enter
-execute if score #heavy_active h.tmp matches 0 if entity @s[tag=havoc.heavy_active16] run function havoc:r16/water/leave
-execute if score #heavy_active h.tmp matches 1 if score @s h.armor matches 3.. run function havoc:r16/water/heavy
-execute store result score @s h.water_y run data get entity @s Pos[1] 1000
+execute unless predicate havoc:wet run return run function havoc:r68/water/clear
+execute unless score @s h.armor matches 1.. run return run function havoc:r68/water/clear
+execute if items entity @s armor.feet *[minecraft:enchantments~[{enchantments:"minecraft:depth_strider",levels:{min:3}}]] run return run function havoc:r68/water/clear
+scoreboard players set #wet_fraction68 h.tmp 3
+execute if items entity @s armor.feet *[minecraft:enchantments~[{enchantments:"minecraft:depth_strider",levels:{min:1}}]] run scoreboard players set #wet_fraction68 h.tmp 2
+execute if items entity @s armor.feet *[minecraft:enchantments~[{enchantments:"minecraft:depth_strider",levels:{min:2}}]] run scoreboard players set #wet_fraction68 h.tmp 1
+scoreboard players operation #wet_weight68 h.tmp = @s h.armor
+scoreboard players operation #wet_weight68 h.tmp *= #wet_fraction68 h.tmp
+execute unless score @s h.r17_weight = #wet_weight68 h.tmp run function havoc:r16/water/enter
+execute if score @s h.armor matches 3.. run function havoc:r16/water/heavy

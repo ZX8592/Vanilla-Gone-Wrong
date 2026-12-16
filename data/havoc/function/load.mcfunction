@@ -90,7 +90,7 @@ scoreboard players set #20 h.tmp 20
 scoreboard players set #clock h.time 0
 function havoc:r13/falling/setup
 function havoc:r16/setup
-tellraw @a {"text":"[原版失控 V1.61]  by 风ノ夏 数据包已加载","color":"dark_red"}
+tellraw @a {"text":"[原版失控 V1.72]  by 风ノ夏 数据包已加载","color":"dark_red"}
 scoreboard objectives add h.r17_weight dummy
 scoreboard objectives add h.r17_pull dummy
 scoreboard objectives add h.r17_cd dummy
@@ -154,3 +154,14 @@ scoreboard players set #food_pulse55 h.tmp 0
 function havoc:r53/wear/load
 function havoc:r56/wear/load
 scoreboard objectives add h.shuffle_full57 dummy
+execute unless score #hard65 h.cfg matches 0..1 run scoreboard players set #hard65 h.cfg 1
+execute unless score #death_drops65 h.cfg matches 0..1 run scoreboard players set #death_drops65 h.cfg 1
+execute if score #hard65 h.cfg matches 1 if score #enabled h.cfg matches 1 run function havoc:r65/difficulty/check
+
+scoreboard objectives add h.g_player67 dummy
+scoreboard objectives add h.g_target67 dummy
+scoreboard objectives add h.swap_cd dummy
+scoreboard objectives add h.inflate dummy
+scoreboard objectives add h.cfx dummy
+scoreboard objectives add h.cfy dummy
+scoreboard objectives add h.cfz dummy

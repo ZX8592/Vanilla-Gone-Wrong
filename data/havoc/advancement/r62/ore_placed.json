@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "placement": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "dimension": "minecraft:overworld",
+            "block": {
+              "blocks": "#havoc:r62/ambush_minerals"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "havoc:r62/ore/placed"
+  }
+}

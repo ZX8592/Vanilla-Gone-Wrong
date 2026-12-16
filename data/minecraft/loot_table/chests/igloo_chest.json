@@ -65,8 +65,19 @@
             "type": "minecraft:sequence",
             "functions": [
               {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:max_damage": 33
+                }
+              },
+              {
                 "type": "minecraft:sequence",
-                "functions": []
+                "functions": [
+                  {
+                    "type": "minecraft:sequence",
+                    "functions": []
+                  }
+                ]
               }
             ]
           }
@@ -110,6 +121,19 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_apple"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_flurry"
         }
       ],
       "rolls": 1

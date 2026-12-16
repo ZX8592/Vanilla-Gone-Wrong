@@ -1,5 +1,5 @@
 {
-  "parent": "havoc:manual/the_nether/silk_touch",
+  "parent": "havoc:manual/the_nether/soul_torch",
   "display": {
     "icon": {
       "id": "minecraft:dragon_breath"
@@ -8,7 +8,7 @@
       "text": "龙息弹-说明"
     },
     "description": {
-      "text": "就像弹回恶魂火球那样，把末影龙的龙息弹击退回去！"
+      "text": "用近战攻击或箭矢击回末影龙发射的龙息弹"
     },
     "show_toast": false,
     "announce_to_chat": false,
@@ -23,15 +23,10 @@
           "terms": [
             "havoc:blast_loot_enabled",
             {
-              "type": "minecraft:any_of",
-              "terms": [
-                {
-                  "type": "minecraft:location_check",
-                  "predicate": {
-                    "dimension": "minecraft:the_end"
-                  }
-                }
-              ]
+              "type": "minecraft:location_check",
+              "predicate": {
+                "dimension": "minecraft:the_end"
+              }
             }
           ]
         }

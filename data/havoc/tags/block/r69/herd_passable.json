@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "#havoc:passable",
+    "#minecraft:small_flowers",
+    "minecraft:sunflower",
+    "minecraft:lilac",
+    "minecraft:rose_bush",
+    "minecraft:peony",
+    "minecraft:pitcher_plant",
+    "minecraft:bush",
+    "minecraft:dead_bush",
+    "minecraft:short_dry_grass",
+    "minecraft:tall_dry_grass",
+    "minecraft:leaf_litter",
+    "minecraft:pink_petals",
+    "minecraft:wildflowers"
+  ]
+}

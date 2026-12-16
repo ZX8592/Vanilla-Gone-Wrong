@@ -2,6 +2,6 @@
 function havoc:mob/zombie_traits
 attribute @s minecraft:movement_speed base set 0.46
 tag @s add havoc.drowned_speed11
-attribute @s minecraft:follow_range base set 64
+attribute @s minecraft:follow_range base set 56
 function havoc:r13/drowned_weapon
 tag @s add havoc.initialized

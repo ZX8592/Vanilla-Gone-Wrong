@@ -5,19 +5,43 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:stone_pickaxe"
+          "name": "minecraft:stone_pickaxe",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:max_damage": 33
+            }
+          }
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:stone_axe"
+          "name": "minecraft:stone_axe",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:max_damage": 33
+            }
+          }
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:stone_hoe"
+          "name": "minecraft:stone_hoe",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:max_damage": 33
+            }
+          }
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:stone_shovel"
+          "name": "minecraft:stone_shovel",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:max_damage": 33
+            }
+          }
         }
       ],
       "rolls": 1

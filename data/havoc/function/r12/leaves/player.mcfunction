@@ -1,3 +1,4 @@
+execute if predicate havoc:r62/sneaking run return run function havoc:r60/leaves/clear
 execute unless block ~ ~-0.1 ~ #havoc:compat/vanilla_leaves unless block ~ ~ ~ #havoc:compat/vanilla_leaves run return run function havoc:r60/leaves/clear
 function havoc:r60/feet/weight
 execute if score #foot_weight59 h.tmp matches ..1 run return run function havoc:r60/leaves/clear

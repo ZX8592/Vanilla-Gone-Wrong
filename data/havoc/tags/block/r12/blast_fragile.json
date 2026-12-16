@@ -271,6 +271,10 @@
     "minecraft:yellow_terracotta",
     "minecraft:yellow_wool",
     "minecraft:yellow_wool_slab",
-    "minecraft:yellow_wool_stairs"
+    "minecraft:yellow_wool_stairs",
+    "minecraft:frosted_ice",
+    "minecraft:brittle_ice",
+    "minecraft:powder_snow",
+    "minecraft:packed_ice"
   ]
 }

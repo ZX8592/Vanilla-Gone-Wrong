@@ -1,0 +1,11 @@
+execute if score #death_remaining65 h.tmp matches 2477.. run function havoc:r65/death/orb_group {value:2477}
+execute if score #death_remaining65 h.tmp matches 1237.. run function havoc:r65/death/orb_group {value:1237}
+execute if score #death_remaining65 h.tmp matches 617.. run function havoc:r65/death/orb_group {value:617}
+execute if score #death_remaining65 h.tmp matches 307.. run function havoc:r65/death/orb_group {value:307}
+execute if score #death_remaining65 h.tmp matches 149.. run function havoc:r65/death/orb_group {value:149}
+execute if score #death_remaining65 h.tmp matches 73.. run function havoc:r65/death/orb_group {value:73}
+execute if score #death_remaining65 h.tmp matches 37.. run function havoc:r65/death/orb_group {value:37}
+execute if score #death_remaining65 h.tmp matches 17.. run function havoc:r65/death/orb_group {value:17}
+execute if score #death_remaining65 h.tmp matches 7.. run function havoc:r65/death/orb_group {value:7}
+execute if score #death_remaining65 h.tmp matches 3.. run function havoc:r65/death/orb_group {value:3}
+execute if score #death_remaining65 h.tmp matches 1.. run function havoc:r65/death/orb_group {value:1}

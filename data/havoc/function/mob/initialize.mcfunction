@@ -15,6 +15,7 @@ execute if entity @s[type=minecraft:elder_guardian] run function havoc:mob/init/
 execute if entity @s[type=minecraft:ender_dragon] run function havoc:mob/init/ender_dragon
 execute if entity @s[type=minecraft:enderman] run function havoc:mob/init/enderman
 execute if entity @s[type=minecraft:evoker] run function havoc:mob/init/evoker
+execute if entity @s[type=minecraft:frostbite] run function havoc:mob/init/frostbite
 execute if entity @s[type=minecraft:ghast] run function havoc:mob/init/ghast
 execute if entity @s[type=minecraft:giant] run function havoc:mob/init/giant
 execute if entity @s[type=minecraft:goat] run function havoc:mob/init/goat

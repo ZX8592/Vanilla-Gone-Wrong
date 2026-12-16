@@ -15,7 +15,16 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:deepslate_copper_ore"
+          "name": "minecraft:deepslate_copper_ore",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "add": true,
+            "count": {
+              "type": "minecraft:binomial",
+              "n": 1,
+              "p": 0.3
+            }
+          }
         }
       ]
     }

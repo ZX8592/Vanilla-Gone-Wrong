@@ -7,9 +7,9 @@
       "text": "靠山也靠不住"
     },
     "description": {
-      "text": "击败一只携带末影水晶的僵尸或幻翼。"
+      "text": "击败一只携带末影水晶的僵尸或幻翼"
     },
-    "frame": "challenge",
+    "frame": "task",
     "show_toast": true,
     "announce_to_chat": false,
     "hidden": true
@@ -36,8 +36,5 @@
       }
     }
   },
-  "parent": "havoc:guide/root",
-  "rewards": {
-    "experience": 30
-  }
+  "parent": "havoc:guide/root"
 }

@@ -1,5 +1,6 @@
 execute if entity @s[nbt={FallFlying:1b}] run return 0
 execute on vehicle run return 0
+execute if predicate havoc:r62/sneaking run return 0
 function havoc:r60/feet/infested
 execute unless block ~ ~0.1 ~ #havoc:r59/trample_plants run return 0
 function havoc:r60/feet/weight

@@ -10,8 +10,19 @@
             "type": "minecraft:sequence",
             "functions": [
               {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:max_damage": 33
+                }
+              },
+              {
                 "type": "minecraft:sequence",
-                "functions": []
+                "functions": [
+                  {
+                    "type": "minecraft:sequence",
+                    "functions": []
+                  }
+                ]
               }
             ]
           }
@@ -24,8 +35,19 @@
             "type": "minecraft:sequence",
             "functions": [
               {
+                "type": "minecraft:set_components",
+                "components": {
+                  "minecraft:max_damage": 15
+                }
+              },
+              {
                 "type": "minecraft:sequence",
-                "functions": []
+                "functions": [
+                  {
+                    "type": "minecraft:sequence",
+                    "functions": []
+                  }
+                ]
               }
             ]
           }
@@ -37,12 +59,24 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:stone_pickaxe"
+          "name": "minecraft:stone_pickaxe",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:max_damage": 33
+            }
+          }
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:wooden_pickaxe",
-          "weight": 3
+          "weight": 3,
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:max_damage": 15
+            }
+          }
         }
       ],
       "rolls": 1

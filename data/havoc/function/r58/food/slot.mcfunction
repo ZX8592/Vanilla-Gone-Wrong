@@ -7,3 +7,4 @@ $execute store result score #meat_count58 h.tmp run data get entity @s $(path).c
 $execute if score #meat_count58 h.tmp matches 2.. run item modify entity @s $(slot) {type:"minecraft:set_count",count:-1,add:true}
 execute if score #meat_count58 h.tmp matches 2.. run give @s rotten_flesh 1
 $execute if score #meat_count58 h.tmp matches 1 run item replace entity @s $(slot) with rotten_flesh 1
+advancement grant @s only havoc:guide/meat_rot

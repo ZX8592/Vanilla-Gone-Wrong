@@ -32,8 +32,8 @@
             {
               "type": "minecraft:explode",
               "attribute_to_user": false,
-              "radius": 4.0,
-              "knockback_multiplier": 1.4,
+              "radius": 3.0,
+              "knockback_multiplier": 1.2,
               "block_interaction": "none",
               "create_fire": false,
               "small_particle": {
@@ -67,8 +67,8 @@
             {
               "type": "minecraft:explode",
               "attribute_to_user": false,
-              "radius": 4.0,
-              "knockback_multiplier": 1.4,
+              "radius": 3.0,
+              "knockback_multiplier": 1.2,
               "block_interaction": "none",
               "create_fire": false,
               "small_particle": {

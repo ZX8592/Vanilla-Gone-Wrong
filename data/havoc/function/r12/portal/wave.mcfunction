@@ -1,3 +1,4 @@
+execute if function havoc:r68/protection/gate run return 0
 execute unless entity @a[distance=..96,gamemode=!spectator] run return 0
 execute if score @s h.r17_wave matches 1.. run return 0
 function havoc:portal/recount

@@ -1,5 +1,5 @@
 {
-  "parent": "havoc:manual/overworld/copper_torch",
+  "parent": "havoc:manual/overworld/sneak",
   "display": {
     "icon": {
       "id": "minecraft:golden_chestplate"
@@ -8,7 +8,7 @@
       "text": "僵尸猪灵-说明"
     },
     "description": {
-      "text": "金甲能让你与它们相安无事——但激怒它们之后可就不灵了！"
+      "text": "金甲能让你与它们相安无事，但请不要激怒它们"
     },
     "show_toast": false,
     "announce_to_chat": false,
@@ -25,7 +25,7 @@
             {
               "type": "minecraft:location_check",
               "predicate": {
-                "dimension": "minecraft:the_nether"
+                "dimension": "minecraft:overworld"
               }
             }
           ]

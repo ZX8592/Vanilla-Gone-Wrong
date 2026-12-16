@@ -1,4 +1,8 @@
 {
   "replace": false,
-  "values": ["#havoc:r23/zombie_population", "minecraft:zombified_piglin"]
+  "values": [
+    "#havoc:r23/zombie_population",
+    "minecraft:zombified_piglin",
+    "minecraft:frostbite"
+  ]
 }

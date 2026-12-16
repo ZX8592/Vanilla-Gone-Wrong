@@ -1,0 +1,13 @@
+execute positioned ~5.5 ~4 ~-1.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:5,dy:4,dz:-2}
+execute positioned ~5.5 ~6 ~4.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:5,dy:6,dz:4}
+execute positioned ~6.5 ~-5 ~2.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:6,dy:-5,dz:2}
+execute positioned ~6.5 ~-4 ~-4.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:6,dy:-4,dz:-5}
+execute positioned ~6.5 ~-2 ~1.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:6,dy:-2,dz:1}
+execute positioned ~6.5 ~-1 ~-5.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:6,dy:-1,dz:-6}
+execute positioned ~6.5 ~1 ~0.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:6,dy:1,dz:0}
+execute positioned ~6.5 ~4 ~-0.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:6,dy:4,dz:-1}
+execute positioned ~7.5 ~-2 ~2.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:7,dy:-2,dz:2}
+execute positioned ~7.5 ~-1 ~-4.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:7,dy:-1,dz:-5}
+execute positioned ~7.5 ~1 ~1.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:7,dy:1,dz:1}
+execute positioned ~7.5 ~4 ~0.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:7,dy:4,dz:0}
+execute positioned ~8.5 ~1 ~2.5 if block ~ ~ ~ #havoc:r19/ambush_ores if block ~ ~1 ~ #havoc:air if block ~ ~2 ~ #havoc:air if entity @s[distance=..8] run function havoc:r19/ore/key {dx:8,dy:1,dz:2}

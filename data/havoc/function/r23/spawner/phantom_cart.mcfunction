@@ -1,5 +1,5 @@
 execute unless entity @a[distance=..48,gamemode=!spectator] run return 0
-execute unless entity @s[nbt={MinSpawnDelay:500s,MaxSpawnDelay:700s}] run data merge entity @s {MinSpawnDelay:500s,MaxSpawnDelay:700s}
+execute unless entity @s[nbt={MinSpawnDelay:600s,MaxSpawnDelay:800s}] run data merge entity @s {MinSpawnDelay:600s,MaxSpawnDelay:800s}
 execute store result score #delay23 h.tmp run data get entity @s Delay
 execute unless score #delay23 h.tmp matches 0..1 run return 0
 function havoc:r23/spawner/cap_phantom

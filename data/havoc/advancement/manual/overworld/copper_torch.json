@@ -1,5 +1,5 @@
 {
-  "parent": "havoc:manual/overworld/apple",
+  "parent": "havoc:manual/overworld/tools",
   "display": {
     "icon": {
       "id": "minecraft:copper_torch"
@@ -8,7 +8,7 @@
       "text": "铜火把-说明"
     },
     "description": {
-      "text": "铜用不完？试试铜火把，它能在雨中燃烧。"
+      "text": "使用铜粒合成的铜火把不会在雨中熄灭"
     },
     "show_toast": false,
     "announce_to_chat": false,

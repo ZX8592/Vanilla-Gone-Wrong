@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:copy_custom_data",
+  "condition": {
+    "type": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+      "minecraft:entity_type": "minecraft:tnt_minecart"
+    }
+  },
+  "source": "this",
+  "ops": [
+    {
+      "source": "Pos",
+      "target": "havoc_tnt_origin69",
+      "op": "replace"
+    },
+    {
+      "source": "Tags",
+      "target": "havoc_tnt_tags69",
+      "op": "replace"
+    }
+  ]
+}

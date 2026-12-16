@@ -1,0 +1,1 @@
+$execute positioned ~$(x) ~$(y) ~$(z) if block ~ ~ ~ minecraft:chiseled_bookshelf if items block ~ ~ ~ container.$(slot) #minecraft:bookshelf_books run function havoc:r68/enchant/remove_here {slot:$(slot)}

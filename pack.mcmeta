@@ -1,12 +1,12 @@
 {
   "pack": {
-    "description": "原版失控 · Java 26.3 · v1.61",
+    "description": "原版失控 · Java 26.4 · v1.72",
     "min_format": [
-      121,
+      129,
       0
     ],
     "max_format": [
-      121,
+      129,
       0
     ]
   }

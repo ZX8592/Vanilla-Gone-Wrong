@@ -7,7 +7,7 @@
       "text": "虚有其表"
     },
     "description": {
-      "text": "破损的护甲挡不住重击，及时修补你的防具。"
+      "text": "耐久越低的盔甲提供的护甲值越少"
     },
     "frame": "task",
     "show_toast": true,

@@ -1,9 +1,11 @@
+execute as @e[type=minecraft:marker,tag=havoc.soul_torch68,distance=0..] at @s unless block ~ ~ ~ #havoc:r68/placement_soul run kill @s
+execute as @e[type=minecraft:marker,tag=havoc.beacon68,distance=0..] at @s unless block ~ ~ ~ minecraft:beacon run kill @s
 # Generated from the approved checklist; Java 26.3.
 execute as @e[distance=0..,type=#havoc:managed,tag=!havoc.initialized,tag=!havoc.compat_exempt] at @s run function havoc:mob/initialize
 execute as @e[distance=0..,type=#havoc:undead,tag=!havoc.compat_exempt] at @s on target if entity @s[type=player] run function havoc:mob/break_door
 execute as @e[distance=0..,type=slime,nbt={Size:0},tag=!havoc.compat_exempt] at @s run damage @p[gamemode=survival,distance=..0.9] 1 minecraft:mob_attack by @s
 execute as @e[distance=0..,type=vindicator,tag=!havoc.compat_exempt] at @s on target if entity @s[type=player] run function havoc:mob/wood_break
-execute as @e[distance=0..,type=horse,nbt={Tame:0b,Bred:0b},tag=!havoc.bred,tag=!havoc.compat_exempt] at @s unless data entity @s CustomName if entity @p[gamemode=survival,distance=..9] run function havoc:mob/horse_trap
+execute as @e[distance=0..,type=horse,nbt={Tame:0b,Bred:0b},tag=!havoc.bred,tag=!havoc.compat_exempt] at @s unless data entity @s CustomName if entity @p[gamemode=survival,distance=..16] run function havoc:mob/horse_trap
 execute as @e[distance=0..,type=camel,tag=!havoc.safe,tag=!havoc.bred,tag=!havoc.compat_exempt] at @s unless items entity @s saddle * unless data entity @s Passengers[0] if entity @p[gamemode=survival,distance=..5] run function havoc:mob/camel_trap
 execute as @e[distance=0..,type=nautilus,tag=!havoc.safe,tag=!havoc.compat_exempt] at @s unless data entity @s Owner if entity @p[gamemode=survival,distance=..5] run function havoc:mob/nautilus_trap
 execute as @e[distance=0..,type=pufferfish,tag=!havoc.compat_exempt] at @s if entity @p[gamemode=survival,distance=..5] run data merge entity @s {PuffState:2}
@@ -41,16 +43,18 @@ execute as @e[distance=0..,type=iron_golem,scores={h.golem18=1..},nbt=!{Health:0
 execute as @e[distance=0..,type=#havoc:r18/wall_mobs,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] at @s run function havoc:r12/zombie_target
 
 execute as @e[distance=0..,type=#havoc:r23/size_animals,tag=!havoc.size23,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] run function havoc:r23/size/animals
+execute as @e[distance=0..,type=#havoc:r23/size_animals,tag=havoc.baby_size63,tag=!havoc.compat_exempt] unless predicate havoc:baby run function havoc:r63/animals/grown
 execute as @e[distance=0..,type=#havoc:r23/size_fishes,tag=!havoc.size23,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] at @s run function havoc:r23/size/fishes
 
-execute as @e[distance=0..,type=creeper,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] at @s run function havoc:r25/wall_target {range:16}
+execute as @e[distance=0..,type=creeper,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] at @s run function havoc:r69/creeper/second
 execute as @e[distance=0..,type=#havoc:r25/wall_spiders,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] at @s run function havoc:r50/spider/target
 execute as @e[distance=0..,type=#havoc:r25/wall_skeletons,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] at @s run function havoc:r25/wall_target {range:16}
 
-execute as @e[distance=0..,type=creeper,tag=!havoc.synthetic,nbt=!{Health:0.0f},tag=!havoc.compat_exempt] at @s if entity @a[gamemode=!creative,gamemode=!spectator,distance=..8] if predicate havoc:chance/4 run function havoc:r27/creeper/self_destruct
+execute as @e[distance=0..,type=phantom,tag=havoc.initialized,tag=!havoc.hp10,tag=!havoc.compat_exempt] run function havoc:r69/phantom_hp
 
 execute as @e[distance=0..,type=marker,tag=havoc.ruin31,tag=!havoc.ruin_triggered31] at @s if entity @a[gamemode=!creative,gamemode=!spectator,distance=..16] run function havoc:r31/ruin/start
 execute as @e[distance=0..,type=marker,tag=havoc.ruin31,tag=havoc.ruin_triggered31,scores={h.r17_wave=1..}] at @s run function havoc:r31/ruin/pending
 execute as @e[distance=0..,type=marker,tag=havoc.sculk_surface31] at @s run function havoc:r31/sculk/surface_check
 
 execute as @e[distance=0..,type=marker,tag=havoc.structure_chest] at @s run function havoc:r31/mansion/transfer
+execute if entity @e[distance=0..,type=#havoc:r69/illagers,tag=!havoc.compat_exempt,limit=1] run function havoc:r69/feud/second

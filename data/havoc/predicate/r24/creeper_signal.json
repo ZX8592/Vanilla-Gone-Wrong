@@ -6,7 +6,7 @@
       "minecraft:luck": {
         "amplifier": {
           "min": 213,
-          "max": 213
+          "max": 214
         }
       }
     }

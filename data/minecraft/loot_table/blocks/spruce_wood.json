@@ -18,7 +18,8 @@
               "condition": {
                 "type": "minecraft:inverted",
                 "term": "havoc:r43/silk_axe"
-              }
+              },
+              "modifier": "havoc:r65/wood_yield"
             }
           ]
         }
@@ -168,6 +169,7 @@
                 "tag": "{havoc_dimension_event:\"overworld_blast\"}",
                 "type": "minecraft:set_custom_data"
               },
+              "havoc:r69/tnt_blast_origin",
               {
                 "components": {
                   "minecraft:max_stack_size": 1,

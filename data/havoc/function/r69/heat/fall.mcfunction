@@ -1,0 +1,1 @@
+$summon minecraft:falling_block ~0.5 ~ ~0.5 {BlockState:{id:"minecraft:icicle",properties:{vertical_direction:"down",thickness:"$(thickness)",attached:"$(attached)",waterlogged:"false"}},Time:1,DropItem:1b,HurtEntities:$(hurts)b,FallHurtAmount:$(damage)f,FallHurtMax:$(max_damage)}

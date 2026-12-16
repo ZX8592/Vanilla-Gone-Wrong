@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 7,
+      "offsetY": 4,
+      "offsetZ": 2
+    },
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "block": {
+          "blocks": "#havoc:r19/ambush_ores"
+        }
+      },
+      "offsetX": 8,
+      "offsetY": -1,
+      "offsetZ": -2
+    }
+  ]
+}
